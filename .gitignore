@@ -1,0 +1,25 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Large generated datasets, checkpoints, logs, and figures
+outputs/
+outputs_v*/
+figures/
+papers/
+JPDA固有问题/
+M6_S2_后验与加速度验证/
+*.pt
+*.pth
+*.npz
+*.npy
+*.pkl
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

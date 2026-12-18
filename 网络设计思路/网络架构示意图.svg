@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 960" width="1500" height="960">
+  <defs>
+    <style>
+      .bg { fill: #FFFFFF; }
+      .title { font-family: "Microsoft YaHei", "PingFang SC", "SimHei", sans-serif; font-size: 22px; font-weight: 700; fill: #1A2B49; }
+      .subtitle { font-family: "Microsoft YaHei", "PingFang SC", "SimHei", sans-serif; font-size: 13px; fill: #4A5568; }
+      .box-title { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 13.5px; font-weight: 700; fill: #1A202C; }
+      .body { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 11.5px; fill: #2D3748; }
+      .body-bold { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 11.5px; font-weight: 700; fill: #1A365D; }
+      .formula { font-family: "Cambria Math", "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 11.5px; font-weight: 600; fill: #1A202C; }
+      .small { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 10.8px; fill: #4A5568; }
+      .edge-label { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 11.2px; font-weight: 600; fill: #2B6CB0; }
+      .edge-label-green { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 12px; font-weight: 700; fill: #22543D; }
+      .edge-label-teal { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 11.2px; font-weight: 600; fill: #234E52; }
+      .edge-label-orange { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 11px; font-weight: 600; fill: #9C4221; }
+      .card-shadow { filter: drop-shadow(0px 2px 4px rgba(15, 23, 42, 0.06)); }
+    </style>
+
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2B6CB0"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2C7A7B"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C05621"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2F855A"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#6B46C1"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#718096"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1500" height="960" class="bg"/>
+
+  <!-- Header -->
+  <text x="750" y="38" text-anchor="middle" class="title">预测与关联紧耦合的雷达多目标跟踪网络总体架构示意图</text>
+  <text x="750" y="62" text-anchor="middle" class="subtitle">纯二维点迹（无多普勒） · 抗杂波与连续漏检 · 6～15 帧变长掩码无缝承接第三章航迹起始 · 无协方差死循环闭环</text>
+
+  <!-- ==================== LEFT INPUTS COLUMN (x: 24 ~ 236) ==================== -->
+  <!-- Chapter 3 Track Initiation -->
+  <g class="card-shadow">
+    <rect x="24" y="102" width="212" height="122" rx="10" fill="#F5F2FC" stroke="#6B46C1" stroke-width="1.8"/>
+    <rect x="24" y="102" width="212" height="30" rx="10" fill="#6B46C1"/>
+    <rect x="24" y="122" width="212" height="10" fill="#6B46C1"/>
+    <text x="130" y="122" text-anchor="middle" style="font-family:'Microsoft YaHei',sans-serif;font-size:13px;font-weight:700;fill:#FFFFFF;">第三章：航迹起始模块</text>
+    <text x="36" y="155" class="body-bold">• 6 帧确认起批初始航迹</text>
+    <text x="36" y="177" class="body">• 输出初始状态与短历史队列</text>
+    <text x="36" y="199" class="body">• 接收门外点迹起批新目标</text>
+  </g>
+
+  <!-- Current Frame Radar Measurements -->
+  <g class="card-shadow">
+    <rect x="24" y="458" width="212" height="128" rx="10" fill="#FFF5F0" stroke="#D96B43" stroke-width="1.8"/>
+    <rect x="24" y="458" width="212" height="30" rx="10" fill="#D96B43"/>
+    <rect x="24" y="478" width="212" height="10" fill="#D96B43"/>
+    <text x="130" y="478" text-anchor="middle" style="font-family:'Microsoft YaHei',sans-serif;font-size:13px;font-weight:700;fill:#FFFFFF;">当前帧雷达点迹集 Z(k+1)</text>
+    <text x="36" y="510" class="body-bold">• 纯 2D 笛卡尔位置 (z_x, z_y)</text>
+    <text x="36" y="531" class="body">• 含泊松背景虚假量测（杂波）</text>
+    <text x="36" y="552" class="body">• 含随机/连续漏检 (P_d &lt; 1)</text>
+    <text x="36" y="573" class="body">• 含邻近伴飞与近距交叉目标</text>
+  </g>
+
+  <!-- Known Sensor Priors -->
+  <g class="card-shadow">
+    <rect x="24" y="602" width="212" height="94" rx="10" fill="#F7FAFC" stroke="#718096" stroke-width="1.5"/>
+    <text x="130" y="625" text-anchor="middle" class="box-title">已知雷达物理先验参数</text>
+    <text x="36" y="647" class="formula">观测矩阵 H = [I₂  0₂]</text>
+    <text x="36" y="666" class="formula">量测噪声 R = diag(σ²_x, σ²_y)</text>
+    <text x="36" y="685" class="small">卡方波门阈值 γ（99% ≈ 9.21）</text>
+  </g>
+
+  <!-- ==================== STAGE 1: TRAJECTORY PREDICTION NETWORK (x: 304 ~ 1474) ==================== -->
+  <rect x="304" y="86" width="1170" height="292" rx="12" fill="#F0F6FC" stroke="#2B6CB0" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="320" y="96" width="540" height="26" rx="6" fill="#2B6CB0"/>
+  <text x="590" y="114" text-anchor="middle" style="font-family:'Microsoft YaHei',sans-serif;font-size:13.5px;font-weight:700;fill:#FFFFFF;">阶段一：抗漏检与扰动的多步概率航迹预测网络（支持 N_k 条航迹批处理并行）</text>
+
+  <!-- Sub-box 1.1: Sliding Window Input -->
+  <g class="card-shadow">
+    <rect x="322" y="136" width="256" height="226" rx="8" fill="#FFFFFF" stroke="#3182CE" stroke-width="1.6"/>
+    <text x="450" y="158" text-anchor="middle" class="box-title">变长历史滑窗与局部相对归一化</text>
+    <line x1="336" y1="168" x2="564" y2="168" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="336" y="189" class="body-bold">• 窗口：L_min = 6 → L_max = 15 帧</text>
+    <text x="336" y="210" class="body">• 输入张量形状：[N_k, 15, 6]</text>
+    <text x="336" y="231" class="body">  ① 相对位移增量 Δx̃_t, Δỹ_t</text>
+    <text x="336" y="252" class="body">  ② 归一化滤波速度 ṽ_x,t, ṽ_y,t</text>
+    <text x="336" y="273" class="body">  ③ 观测置信度 c_t ∈ [0, 1]（漏检为0）</text>
+    <text x="336" y="294" class="body">  ④ 连续漏检步数 Δτ̃_t</text>
+    <rect x="334" y="310" width="232" height="38" rx="6" fill="#EBF8FF" stroke="#63B3ED" stroke-width="1"/>
+    <text x="450" y="326" text-anchor="middle" class="small" style="font-weight:700;fill:#2B6CB0;">配套 padding_mask（左侧空槽补零屏蔽）</text>
+    <text x="450" y="342" text-anchor="middle" class="small">第 6 帧起批即跑，第 7～14 帧平滑填满</text>
+  </g>
+
+  <!-- Sub-box 1.2: Causal Temporal Encoder -->
+  <g class="card-shadow">
+    <rect x="614" y="148" width="242" height="202" rx="8" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="1.6"/>
+    <text x="735" y="172" text-anchor="middle" class="box-title">轻量因果时序编码器</text>
+    <line x1="628" y1="182" x2="842" y2="182" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="630" y="205" class="body">• 线性投影 (6 → 128) + 位置编码</text>
+    <text x="630" y="227" class="body">• 2 层因果 Transformer Encoder</text>
+    <text x="630" y="248" class="small">  (d=128, 4 Heads；或 2 层 GRU)</text>
+    <text x="630" y="270" class="body">• 传入 src_key_padding_mask</text>
+    <text x="630" y="291" class="small">  严格忽略左侧补零占位符</text>
+    <rect x="628" y="303" width="214" height="34" rx="6" fill="#E6FFFA" stroke="#319795" stroke-width="1.2"/>
+    <text x="735" y="324" text-anchor="middle" class="body-bold" style="fill:#234E52;">航迹历史运动隐特征 h_i ∈ ℝ¹²⁸</text>
+  </g>
+
+  <!-- Sub-box 1.3a: Mean Head -->
+  <g class="card-shadow">
+    <rect x="896" y="130" width="296" height="106" rx="8" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="1.6"/>
+    <text x="1044" y="152" text-anchor="middle" class="box-title">物理惯性残差均值解码头（并行 H 步）</text>
+    <line x1="910" y1="161" x2="1178" y2="161" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="912" y="182" class="formula">x̂_(k+h|k) = x_base_(k+h) + S_scale ⊙ δx̂_(k+h)</text>
+    <text x="912" y="203" class="small">惯性基准 x_base = [p_k + h·T·v_k, v_k]ᵀ，保留运动先验</text>
+    <text x="912" y="224" class="body-bold">输出：1～H 步状态均值 x̂_(k+1:k+H|k) ∈ ℝ^(H×4)</text>
+  </g>
+
+  <!-- Sub-box 1.3b: Covariance Head -->
+  <g class="card-shadow">
+    <rect x="896" y="252" width="296" height="110" rx="8" fill="#FFFFFF" stroke="#2C7A7B" stroke-width="1.8"/>
+    <text x="1044" y="274" text-anchor="middle" class="box-title" style="fill:#1D5E5E;">Cholesky 全秩协方差解码头（并行 H 步）</text>
+    <line x1="910" y1="283" x2="1178" y2="283" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="912" y="304" class="formula">P_(k+h|k) = L_(k+h|k) Lᵀ_(k+h|k) + ε I₄</text>
+    <text x="912" y="325" class="small">输出下三角因子 L（10 标量），对角 Softplus 保正定</text>
+    <text x="912" y="347" class="body-bold" style="fill:#1D5E5E;">输出：全秩预测协方差 P_(k+1:k+H|k) ∈ ℝ^(H×4×4)</text>
+  </g>
+
+  <!-- Sub-box 1.4: Offline Training Loss Box -->
+  <g class="card-shadow">
+    <rect x="1226" y="144" width="228" height="206" rx="8" fill="#FFFAF0" stroke="#C05621" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <text x="1340" y="168" text-anchor="middle" class="box-title" style="fill:#9C4221;">阶段一离线独立训练监督</text>
+    <line x1="1240" y1="178" x2="1440" y2="178" stroke="#FEEBC8" stroke-width="1.2"/>
+    <text x="1240" y="200" class="body-bold" style="fill:#9C4221;">主损失：多步 Gaussian NLL</text>
+    <text x="1240" y="220" class="formula">½ log|P| + ½ eᵀ P⁻¹ e</text>
+    <text x="1240" y="242" class="body">+ λ·L_kin（运动学一致性正则）</text>
+    <text x="1240" y="268" class="small">✓ 直接吸收互协方差 C_xa 与失配</text>
+    <text x="1240" y="288" class="small">✓ 无需真值协方差标签</text>
+    <text x="1240" y="308" class="small">✓ 随机截断 + 漏检 + 3～5% 扰动</text>
+    <text x="1240" y="328" class="small">✓ NEES / 95% 覆盖率校验一致性</text>
+  </g>
+
+  <!-- ==================== MIDDLE LEFT: PHYSICS BRIDGE (x: 304 ~ 682) ==================== -->
+  <rect x="304" y="428" width="378" height="268" rx="12" fill="#EDF7F6" stroke="#2C7A7B" stroke-width="2"/>
+  <rect x="320" y="438" width="346" height="26" rx="6" fill="#2C7A7B"/>
+  <text x="493" y="456" text-anchor="middle" style="font-family:'Microsoft YaHei',sans-serif;font-size:13.5px;font-weight:700;fill:#FFFFFF;">物理桥梁：自适应马氏波门与稀疏二分图</text>
+
+  <!-- Sub-box 2.1: Adaptive Mahalanobis Gate -->
+  <g class="card-shadow">
+    <rect x="320" y="476" width="346" height="94" rx="8" fill="#FFFFFF" stroke="#319795" stroke-width="1.4"/>
+    <text x="493" y="497" text-anchor="middle" class="box-title">自适应马氏椭圆波门筛选</text>
+    <text x="334" y="519" class="formula">S^i = H P^i_(k+1|k) Hᵀ + R,   ẑ^i = H x̂^i_(k+1|k)</text>
+    <text x="334" y="540" class="formula">d²_ij = (z_j − ẑ^i)ᵀ (S^i)⁻¹ (z_j − ẑ^i) ≤ γ</text>
+    <text x="334" y="560" class="small">平稳段紧凑排杂波 · 机动/漏检段自动膨胀兜住真点迹</text>
+  </g>
+
+  <!-- Sub-box 2.2: Sparse Bipartite Graph -->
+  <g class="card-shadow">
+    <rect x="320" y="582" width="346" height="100" rx="8" fill="#FFFFFF" stroke="#319795" stroke-width="1.4"/>
+    <text x="493" y="603" text-anchor="middle" class="box-title">多目标–候选量测稀疏二分图 G = (U, V, E)</text>
+    <text x="334" y="624" class="body">• 航迹节点 U：隐特征 h_i, 预测速度 v̂^i, log|S^i|, Δτ_i</text>
+    <text x="334" y="644" class="body">• 量测节点 V：门内有效点迹 M_cand（含局部密度）</text>
+    <text x="334" y="665" class="body">• 物理边 E：新息 ν_ij, 马氏 d²_ij, 似然, 航向 cosθ_ij</text>
+  </g>
+
+  <!-- ==================== MIDDLE CENTER: NEURAL DATA ASSOCIATION (x: 720 ~ 1164) ==================== -->
+  <rect x="720" y="428" width="444" height="268" rx="12" fill="#FFF8F0" stroke="#C05621" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="736" y="438" width="412" height="26" rx="6" fill="#C05621"/>
+  <text x="942" y="456" text-anchor="middle" style="font-family:'Microsoft YaHei',sans-serif;font-size:13.5px;font-weight:700;fill:#FFFFFF;">阶段二：物理先验引导的多目标神经数据关联网络</text>
+
+  <!-- Sub-box 3.1: Bipartite GNN -->
+  <g class="card-shadow">
+    <rect x="738" y="476" width="408" height="68" rx="8" fill="#FFFFFF" stroke="#DD6B20" stroke-width="1.4"/>
+    <text x="942" y="497" text-anchor="middle" class="box-title">2 层二分图注意力消息传递（Edge-Updating GNN / GAT）</text>
+    <text x="752" y="518" class="body">• 航迹↔量测双向聚合：建模伴飞重叠、交叉竞争与杂波抑制</text>
+    <text x="752" y="536" class="small">  （结合预测航向与历史趋势，化解纯 2D 交叉瞬间的空间位置歧义）</text>
+  </g>
+
+  <!-- Sub-box 3.2: Dustbin + Sinkhorn -->
+  <g class="card-shadow">
+    <rect x="738" y="554" width="408" height="62" rx="8" fill="#FFFFFF" stroke="#DD6B20" stroke-width="1.4"/>
+    <text x="942" y="575" text-anchor="middle" class="box-title">Dustbin 虚拟行列 + 可微 Sinkhorn 双向归一化层</text>
+    <text x="752" y="595" class="body">• 拼接漏检虚拟列（第 0 列）与杂波虚拟行，迭代 15 次软匹配</text>
+    <text x="752" y="611" class="small">  多项式时间近似全局概率分配，规避高密度杂波下 JPDA 组合爆炸</text>
+  </g>
+
+  <!-- Sub-box 3.3: Association Probability Matrix Output -->
+  <g class="card-shadow">
+    <rect x="738" y="626" width="408" height="56" rx="8" fill="#FEFCBF" stroke="#B7791F" stroke-width="1.6"/>
+    <text x="942" y="648" text-anchor="middle" class="body-bold" style="fill:#744210;">输出：软关联概率矩阵 B ∈ [0, 1]^(N_k × (M_cand + 1))</text>
+    <text x="942" y="669" text-anchor="middle" class="formula" style="fill:#744210;">候选点关联概率 β_ij  &amp;  后验漏检概率 β_i0（β_i0 + Σ_j β_ij = 1）</text>
+  </g>
+
+  <!-- ==================== MIDDLE RIGHT: BAYESIAN UPDATE & MANAGEMENT (x: 1202 ~ 1474) ==================== -->
+  <rect x="1202" y="428" width="272" height="268" rx="12" fill="#F0FFF4" stroke="#2F855A" stroke-width="2"/>
+  <rect x="1218" y="438" width="240" height="26" rx="6" fill="#2F855A"/>
+  <text x="1338" y="456" text-anchor="middle" style="font-family:'Microsoft YaHei',sans-serif;font-size:13.5px;font-weight:700;fill:#FFFFFF;">阶段三：贝叶斯更新与航迹管理</text>
+
+  <!-- Sub-box 4.1: Bayesian Fusion Update -->
+  <g class="card-shadow">
+    <rect x="1218" y="476" width="240" height="104" rx="8" fill="#FFFFFF" stroke="#38A169" stroke-width="1.5"/>
+    <text x="1338" y="497" text-anchor="middle" class="box-title" style="fill:#22543D;">贝叶斯解析融合更新</text>
+    <text x="1230" y="519" class="formula">K_i = P^i_(k+1|k) Hᵀ (S^i)⁻¹</text>
+    <text x="1230" y="540" class="formula">ν_i = Σ_j β_ij (z_j − H x̂^i_(k+1|k))</text>
+    <text x="1230" y="562" class="formula" style="fill:#22543D;">x̂^i_(k+1|k+1) = x̂^i_(k+1|k) + K_i ν_i</text>
+  </g>
+
+  <!-- Sub-box 4.2: Track Queue & Lifecycle -->
+  <g class="card-shadow">
+    <rect x="1218" y="592" width="240" height="90" rx="8" fill="#FFFFFF" stroke="#38A169" stroke-width="1.5"/>
+    <text x="1338" y="613" text-anchor="middle" class="box-title" style="fill:#22543D;">历史队列与航迹生命周期</text>
+    <text x="1230" y="634" class="body">• 压入 x̂_(k+1|k+1), c_i=1−β_i0, Δτ_i</text>
+    <text x="1230" y="654" class="body">• 连续漏检 ≥ K_del 终结航迹</text>
+    <text x="1230" y="674" class="body">• 未入波门点迹 → 回流第三章</text>
+  </g>
+
+  <!-- ==================== CONNECTING ARROWS (STRICTLY NON-OVERLAPPING) ==================== -->
+  <!-- Chapter 3 -> Stage 1.1 -->
+  <path d="M 236 164 L 320 164" fill="none" stroke="#6B46C1" stroke-width="2" marker-end="url(#arrow-purple)"/>
+  <text x="276" y="154" text-anchor="middle" class="small" style="fill:#6B46C1;font-weight:700;">6帧起批</text>
+
+  <!-- 1.1 -> 1.2 -->
+  <path d="M 578 248 L 612 248" fill="none" stroke="#2B6CB0" stroke-width="2" marker-end="url(#arrow-blue)"/>
+
+  <!-- 1.2 -> 1.3a & 1.3b -->
+  <path d="M 856 212 L 876 212 L 876 183 L 894 183" fill="none" stroke="#2B6CB0" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <path d="M 856 282 L 876 282 L 876 307 L 894 307" fill="none" stroke="#2C7A7B" stroke-width="2" marker-end="url(#arrow-teal)"/>
+
+  <!-- 1.3a & 1.3b -> Offline Loss (dashed) -->
+  <path d="M 1192 186 L 1224 186" fill="none" stroke="#C05621" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow-orange)"/>
+  <path d="M 1192 306 L 1224 306" fill="none" stroke="#C05621" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow-orange)"/>
+
+  <!-- h_i bus: 1.2 bottom -> Physics Bridge (top right) -->
+  <path d="M 735 350 L 735 393 L 598 393 L 598 426" fill="none" stroke="#2C7A7B" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <rect x="619" y="383" width="96" height="18" rx="4" fill="#FFFFFF"/>
+  <text x="667" y="396" text-anchor="middle" class="edge-label-teal">历史隐特征 h_i</text>
+
+  <!-- x_hat & P bus: from 1.3a/1.3b down to corridor y=409 -> left to Physics Bridge, right to Stage 3 -->
+  <path d="M 1044 236 L 1044 250" fill="none" stroke="#2B6CB0" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <path d="M 1044 362 L 1044 409 L 452 409 L 452 426" fill="none" stroke="#2B6CB0" stroke-width="2.2" marker-end="url(#arrow-blue)"/>
+  <path d="M 1044 409 L 1338 409 L 1338 426" fill="none" stroke="#2B6CB0" stroke-width="2.2" marker-end="url(#arrow-blue)"/>
+  <circle cx="1044" cy="409" r="3.5" fill="#2B6CB0"/>
+  <rect x="780" y="399" width="218" height="19" rx="4" fill="#FFFFFF"/>
+  <text x="889" y="412" text-anchor="middle" class="edge-label">预测均值 x̂_(k+1|k) &amp; 全秩协方差 P_(k+1|k)</text>
+  <rect x="1126" y="399" width="150" height="19" rx="4" fill="#FFFFFF"/>
+  <text x="1201" y="412" text-anchor="middle" class="edge-label">先验 x̂_(k+1|k), P_(k+1|k)</text>
+
+  <!-- Unassociated measurements back to Chapter 3 (via open white space above Z_(k+1)) -->
+  <path d="M 304 442 L 130 442 L 130 226" fill="none" stroke="#6B46C1" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arrow-purple)"/>
+  <rect x="64" y="318" width="132" height="36" rx="6" fill="#F5F2FC" stroke="#B794F4" stroke-width="1"/>
+  <text x="130" y="334" text-anchor="middle" class="small" style="fill:#553C9A;font-weight:700;">未落入任何波门的点迹</text>
+  <text x="130" y="349" text-anchor="middle" class="small" style="fill:#6B46C1;">回流第三章起始新航迹</text>
+
+  <!-- Z_(k+1) -> Physics Bridge -->
+  <path d="M 236 520 L 302 520" fill="none" stroke="#D96B43" stroke-width="2.2" marker-end="url(#arrow-orange)"/>
+
+  <!-- Known Priors H, R, gamma -> Physics Bridge (lane x=258) -->
+  <path d="M 236 648 L 258 648 L 258 558 L 302 558" fill="none" stroke="#718096" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow-gray)"/>
+  <rect x="239" y="592" width="38" height="16" rx="3" fill="#FFFFFF"/>
+  <text x="258" y="604" text-anchor="middle" class="small" style="fill:#4A5568;font-weight:600;">H,R,γ</text>
+
+  <!-- Physics Bridge -> Stage 2 -->
+  <path d="M 682 564 L 718 564" fill="none" stroke="#2C7A7B" stroke-width="2.4" marker-end="url(#arrow-teal)"/>
+  <text x="700" y="553" text-anchor="middle" class="edge-label-teal">图 G</text>
+
+  <!-- Stage 2 Output B -> Stage 3 Update (lane x=1182) -->
+  <path d="M 1146 654 L 1182 654 L 1182 528 L 1200 528" fill="none" stroke="#C05621" stroke-width="2.4" marker-end="url(#arrow-orange)"/>
+  <rect x="1166" y="576" width="32" height="30" rx="4" fill="#FFF8F0"/>
+  <text x="1182" y="590" text-anchor="middle" class="edge-label-orange">β_ij</text>
+  <text x="1182" y="603" text-anchor="middle" class="edge-label-orange">β_i0</text>
+
+  <!-- ==================== GLOBAL CLOSED-LOOP FEEDBACK (lane x=284) ==================== -->
+  <path d="M 1338 696 L 1338 748 L 284 748 L 284 282 L 320 282" fill="none" stroke="#2F855A" stroke-width="2.8" marker-end="url(#arrow-green)"/>
+  <rect x="470" y="732" width="710" height="32" rx="16" fill="#F0FFF4" stroke="#2F855A" stroke-width="1.6"/>
+  <text x="825" y="753" text-anchor="middle" class="edge-label-green">在线闭环递推反馈（下一帧）：仅回传滤波状态 x̂_(k+1|k+1)、关联置信度 c_i = 1 − β_i0 与漏检步数 Δτ_i（不回传 P_(k|k)，彻底无死循环）</text>
+
+  <!-- ==================== BOTTOM SUMMARY PANEL ==================== -->
+  <rect x="24" y="796" width="1450" height="140" rx="10" fill="#F8FAFC" stroke="#CBD5E0" stroke-width="1.5"/>
+  <text x="44" y="822" class="box-title" style="fill:#1A365D;">核心设计亮点与三阶段无死循环训练 / 验证 / 测试逻辑</text>
+  <line x1="44" y1="832" x2="1454" y2="832" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Column 1 -->
+  <rect x="44" y="844" width="454" height="78" rx="6" fill="#FFFFFF" stroke="#BEE3F8" stroke-width="1.2"/>
+  <text x="58" y="864" class="body-bold" style="fill:#2B6CB0;">1. 预测端突破（统计一致 + 6～15 帧无缝冷启动）</text>
+  <text x="58" y="884" class="small">• 直接并行输出多步均值 + Cholesky 全秩协方差，NLL 端到端校准</text>
+  <text x="58" y="902" class="small">• 避开 FPFᵀ+GΣ_aGᵀ 忽略互协方差 C_xa 的理论缺陷，训练注入漏检与扰动</text>
+
+  <!-- Column 2 -->
+  <rect x="518" y="844" width="454" height="78" rx="6" fill="#FFFFFF" stroke="#FEEBC8" stroke-width="1.2"/>
+  <text x="532" y="864" class="body-bold" style="fill:#C05621;">2. 关联端突破（协方差波门 + 多目标图竞争消歧）</text>
+  <text x="532" y="884" class="small">• 自适应马氏波门构稀疏二分图，兼顾杂波排斥与漏检重捕获</text>
+  <text x="532" y="902" class="small">• 边特征融马氏距离、统计似然与航向余弦，Sinkhorn 含 Dustbin 输出 β_i0</text>
+
+  <!-- Column 3 -->
+  <rect x="992" y="844" width="462" height="78" rx="6" fill="#FFFFFF" stroke="#C6F6D5" stroke-width="1.2"/>
+  <text x="1006" y="864" class="body-bold" style="fill:#2F855A;">3. 解耦分阶段训练（彻底无死循环 + 分层闭环评估）</text>
+  <text x="1006" y="884" class="small">• 阶段一离线独立训预测网络 → 冻结权重 → 阶段二多目标仿真训关联网络</text>
+  <text x="1006" y="902" class="small">• 测试分层：单模块 RMSE/NLL/NEES + 闭环 OSPA/ID Switch/波门效率</text>
+</svg>
